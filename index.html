@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thendral Organics - Shop</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-name">Thendral Organics</a>
+      <nav aria-label="Main navigation" class="main-nav">
+        <a href="#top">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="cart-summary" aria-live="polite">
+        Cart: <span id="cart-count">0</span> items | <span id="cart-total">₹0.00</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <h1 id="hero-heading">Thendral Organics</h1>
+        <p class="tagline">Fresh millets and cold-pressed oils from local farms</p>
+        <a href="#products" class="btn-primary">Shop now</a>
+      </div>
+    </section>
+
+    <section id="products" class="products-section" aria-labelledby="products-heading">
+      <div class="container">
+        <h2 id="products-heading">Our Products</h2>
+
+        <div class="controls">
+          <div class="search-box">
+            <label for="search-input">Search products</label>
+            <input
+              type="search"
+              id="search-input"
+              placeholder="Search by product name..."
+              autocomplete="off"
+            />
+          </div>
+
+          <div id="filter-buttons" class="filter-buttons" role="group" aria-label="Filter by category">
+            <button type="button" class="filter-btn active" data-category="All" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-category="Millets" aria-pressed="false">Millets</button>
+            <button type="button" class="filter-btn" data-category="Oils" aria-pressed="false">Oils</button>
+            <button type="button" class="filter-btn" data-category="Spices" aria-pressed="false">Spices</button>
+            <button type="button" class="filter-btn" data-category="Snacks" aria-pressed="false">Snacks</button>
+          </div>
+        </div>
+
+        <p id="status" class="status-msg" role="status" aria-live="polite"></p>
+        <p id="result-count" class="result-count" aria-live="polite"></p>
+
+        <div id="product-grid" class="product-grid">
+          <!-- Task 1 sample card (removed dynamically or replaced in Task 2) -->
+          <article class="product-card">
+            <img src="https://placehold.co/300x200?text=P01" alt="Foxtail Millet 1 kg" />
+            <div class="card-body">
+              <span class="category-badge">Millets</span>
+              <h3>Foxtail Millet 1 kg</h3>
+              <p class="price">₹120.00</p>
+              <button type="button" class="add-to-cart-btn">Add to cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="info-section">
+      <div class="container">
+        <h2>About Thendral Organics</h2>
+        <p>We bring farm-fresh millets, traditional cold-pressed oils, aromatic spices, and wholesome snacks from Coimbatore directly to your home.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+      <p>12, Gandhipuram, Coimbatore - 641012</p>
+      <p>WhatsApp: 98765 43210</p>
+      <p>&copy; 2026 Thendral Organics</p>
+    </div>
+  </footer>
+
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
